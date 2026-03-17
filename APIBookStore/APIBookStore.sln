@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIBookStore", "APIBookStore\APIBookStore.csproj", "{F6939436-A5A2-4432-99C4-9A38E78CD1EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F6939436-A5A2-4432-99C4-9A38E78CD1EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6939436-A5A2-4432-99C4-9A38E78CD1EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6939436-A5A2-4432-99C4-9A38E78CD1EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6939436-A5A2-4432-99C4-9A38E78CD1EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7FEA17AE-25E2-45CF-A0B9-82CF2F7D8E6E}
+	EndGlobalSection
+EndGlobal
